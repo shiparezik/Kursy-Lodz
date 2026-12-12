@@ -1,5 +1,7 @@
 # Kursy Łódź
 
+**Demo: [kursy-lodz.vercel.app](https://kursy-lodz.vercel.app)**
+
 Mapa tramwajów i autobusów MPK Łódź na żywo. Dla każdego z ~2400 przystanków aplikacja pokazuje najbliższe odjazdy — nie tylko z rozkładu, ale z uwzględnieniem tego, gdzie pojazd jest naprawdę i ile ma opóźnienia.
 
 ![Kursy Łódź — mapa z tablicą odjazdów](docs/screenshot.png)
