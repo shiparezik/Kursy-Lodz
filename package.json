@@ -1,0 +1,40 @@
+{
+  "name": "kursy-lodz",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "data": "node scripts/build-gtfs.mjs",
+    "predev": "node scripts/ensure-data.mjs && node scripts/copy-map-worker.mjs",
+    "dev": "next dev",
+    "prebuild": "npm run data && node scripts/copy-map-worker.mjs",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "test": "node --test --disable-warning=ExperimentalWarning tests/"
+  },
+  "dependencies": {
+    "gtfs-realtime-bindings": "^3.0.0",
+    "maplibre-gl": "^6.22.0",
+    "next": "16.2.10",
+    "qrcode": "^1.5.4",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.10",
+    "fflate": "^0.8.4",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  }
+}
